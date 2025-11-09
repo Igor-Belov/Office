@@ -1,5 +1,10 @@
+import org.aeonbits.owner.ConfigFactory;
 import org.junit.jupiter.api.*;
+import study.stepup.online.env.config.DBConfig;
+
 import java.sql.*;
+
+import static study.stepup.online.env.Env.DB.DB_CONFIG;
 
 public class AnnTest {
     private Connection connection;
@@ -15,6 +20,7 @@ public class AnnTest {
             connection.close();
         }
     }
+
 
     @Test
     void setAnnDepartmentToHR() throws SQLException {
